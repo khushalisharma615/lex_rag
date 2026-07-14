@@ -1,0 +1,16 @@
+---
+type: legal_document
+title: "USREPORTS-580-82.pdf"
+doc_type: court_case
+source_file: USREPORTS-580-82.pdf
+pages: 18
+tags: [court_case]
+---
+
+# USREPORTS-580-82.pdf
+
+Document type: **court_case** — 18 pages ingested.
+
+## Relationships
+
+_No outgoing citation links detected._

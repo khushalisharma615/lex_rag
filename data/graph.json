@@ -1,0 +1,766 @@
+{
+  "nodes": [
+    {
+      "doc_name": "2023-08-17_LSB11022_888c5fcf3740e4813911e101b37a8ff602b0684b.pdf",
+      "doc_type": "pov",
+      "pages": 5
+    },
+    {
+      "doc_name": "2023-09-18_LSB11043_d1350299fdf0b483f69dba96857b28716e8c9421.pdf",
+      "doc_type": "pov",
+      "pages": 5
+    },
+    {
+      "doc_name": "2023-12-04_LSB11085_6b837b6c26d8ef311a7a853047f2ea7aabfa575c.pdf",
+      "doc_type": "pov",
+      "pages": 5
+    },
+    {
+      "doc_name": "2023-12-26_R47882_f77f7289fb40ba1934ad9731550c3873829b3ae6.pdf",
+      "doc_type": "pov",
+      "pages": 26
+    },
+    {
+      "doc_name": "2024-01-09_LSB11101_8e86c747470bf60d0ab5393fe593120c2c16a466.pdf",
+      "doc_type": "pov",
+      "pages": 6
+    },
+    {
+      "doc_name": "2024-02-21_LSB11117_baa777f9396d85e6b04412fa7816e3041a82ff57.pdf",
+      "doc_type": "pov",
+      "pages": 5
+    },
+    {
+      "doc_name": "2024-03-05_LSB11123_ae2790a928f74a0406a63fe496cf7409a3d0b437.pdf",
+      "doc_type": "pov",
+      "pages": 5
+    },
+    {
+      "doc_name": "2024-07-17_R45394_fe5a676adde1273fe68eef502f30fda8c3d7ac9f.pdf",
+      "doc_type": "pov",
+      "pages": 31
+    },
+    {
+      "doc_name": "2024-10-04_LSB11238_5e97299ff2da85549f48b47755eb346c0c04a373.pdf",
+      "doc_type": "pov",
+      "pages": 5
+    },
+    {
+      "doc_name": "2024-10-07_LSB11239_71cedd8a20f3dca830d830c4392558514db804d6.pdf",
+      "doc_type": "pov",
+      "pages": 3
+    },
+    {
+      "doc_name": "2024-12-19_LSB11252_a749f3db66aeec39a822f61c7472de92a515ddc8.pdf",
+      "doc_type": "pov",
+      "pages": 6
+    },
+    {
+      "doc_name": "2025-01-07_R48323_8d1b8890ddad5d2f1b6192c860d8a5f2e7a890e6.pdf",
+      "doc_type": "pov",
+      "pages": 17
+    },
+    {
+      "doc_name": "2025-03-20_R48467_009465d866adf9ff0b8ad50d964f8211e7c4ede5.pdf",
+      "doc_type": "pov",
+      "pages": 52
+    },
+    {
+      "doc_name": "2025-05-01_R48369_2fc1ee23d652fabb256f7948cc846827f379fda9.pdf",
+      "doc_type": "pov",
+      "pages": 53
+    },
+    {
+      "doc_name": "2025-05-02_R48524_90f4fd2c665557325703f61dacfc74721b6d2f64.pdf",
+      "doc_type": "pov",
+      "pages": 38
+    },
+    {
+      "doc_name": "2025-07-18_LSB11219_104a3018bd3c50b51b93139eeff3c559cbc83077.pdf",
+      "doc_type": "pov",
+      "pages": 5
+    },
+    {
+      "doc_name": "2025-08-08_LSB11348_80b2db388f1797b636e21c94b4cd232ba5d2b9ae.pdf",
+      "doc_type": "pov",
+      "pages": 8
+    },
+    {
+      "doc_name": "2025-08-22_96-950_ba0aa78750eab8f8819558166365e546b9582223.pdf",
+      "doc_type": "pov",
+      "pages": 55
+    },
+    {
+      "doc_name": "2025-09-01_R45618_1c84f972c20ca7f4e76240f1765975ce267db5e5.pdf",
+      "doc_type": "pov",
+      "pages": 111
+    },
+    {
+      "doc_name": "2025-09-19_R48715_b829b450bd6581b26de03da228132106310c18b0.pdf",
+      "doc_type": "pov",
+      "pages": 23
+    },
+    {
+      "doc_name": "2025-09-25_R47679_df545388f704d28e5c7411a590b4bce0f19ef5ad.pdf",
+      "doc_type": "pov",
+      "pages": 38
+    },
+    {
+      "doc_name": "2025-11-26_R40948_e48177b6600db4a89af84c0c6ec18d8712472ef3.pdf",
+      "doc_type": "pov",
+      "pages": 9
+    },
+    {
+      "doc_name": "2026-04-03_R48896_eeb95035f2bad58ea962bf3029d88846ea4f5354.pdf",
+      "doc_type": "pov",
+      "pages": 17
+    },
+    {
+      "doc_name": "2026-06-17_R48999_9ffd1b87d1a2c77705293996a67622d3f5894dce (1).pdf",
+      "doc_type": "pov",
+      "pages": 34
+    },
+    {
+      "doc_name": "2026-07-07_LSB11450_e1755e2de0ae91f9c0685fcc090febef137370ec.pdf",
+      "doc_type": "pov",
+      "pages": 5
+    },
+    {
+      "doc_name": "2026-07-07_R49022_0668b913d1bbe05ce3a70d2b692579c72593f097.pdf",
+      "doc_type": "pov",
+      "pages": 28
+    },
+    {
+      "doc_name": "2026-07-08_LSB11452_4fb6911bd99625f414ee57c9cab493bd0ed7b614.pdf",
+      "doc_type": "pov",
+      "pages": 5
+    },
+    {
+      "doc_name": "97-1025.17.pdf",
+      "doc_type": "pov",
+      "pages": 95
+    },
+    {
+      "doc_name": "CFR-2025-title26-vol15-sec1-9004.pdf",
+      "doc_type": "tax",
+      "pages": 2
+    },
+    {
+      "doc_name": "CFR-2025-title26-vol15-sec1-9005.pdf",
+      "doc_type": "tax",
+      "pages": 2
+    },
+    {
+      "doc_name": "CFR-2025-title26-vol16-sec26-2652-2.pdf",
+      "doc_type": "tax",
+      "pages": 2
+    },
+    {
+      "doc_name": "CFR-2025-title26-vol16-sec26-2653-1.pdf",
+      "doc_type": "tax",
+      "pages": 2
+    },
+    {
+      "doc_name": "CFR-2025-title26-vol16-sec26-2663-1.pdf",
+      "doc_type": "tax",
+      "pages": 1
+    },
+    {
+      "doc_name": "CFR-2025-title26-vol7-sec1-414r-9.pdf",
+      "doc_type": "tax",
+      "pages": 2
+    },
+    {
+      "doc_name": "CFR-2025-title27-vol2-sec40-372.pdf",
+      "doc_type": "tax",
+      "pages": 1
+    },
+    {
+      "doc_name": "CFR-2025-title27-vol2-sec41-83.pdf",
+      "doc_type": "tax",
+      "pages": 1
+    },
+    {
+      "doc_name": "CFR-2025-title27-vol2-sec70-203.pdf",
+      "doc_type": "tax",
+      "pages": 2
+    },
+    {
+      "doc_name": "CFR-2025-title27-vol2-sec70-305.pdf",
+      "doc_type": "tax",
+      "pages": 3
+    },
+    {
+      "doc_name": "COMPS-1143.pdf",
+      "doc_type": "act",
+      "pages": 475
+    },
+    {
+      "doc_name": "COMPS-15475.pdf",
+      "doc_type": "act",
+      "pages": 636
+    },
+    {
+      "doc_name": "R45631.2.pdf",
+      "doc_type": "pov",
+      "pages": 79
+    },
+    {
+      "doc_name": "R48023.11.pdf",
+      "doc_type": "pov",
+      "pages": 35
+    },
+    {
+      "doc_name": "USCODE-2024-title15-chap2-subchapI-sec57a.pdf",
+      "doc_type": "act",
+      "pages": 7
+    },
+    {
+      "doc_name": "USCODE-2024-title15-chap2B-1-sec78jjj.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title15-chap2D-subchapI-sec80a-24.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title15-chap60-subchapVI-sec3431.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title16-chap38-subchapIV-sec1857.pdf",
+      "doc_type": "act",
+      "pages": 4
+    },
+    {
+      "doc_name": "USCODE-2024-title16-chap53-sec3372.pdf",
+      "doc_type": "act",
+      "pages": 4
+    },
+    {
+      "doc_name": "USCODE-2024-title18-partI-chap44-sec922.pdf",
+      "doc_type": "act",
+      "pages": 16
+    },
+    {
+      "doc_name": "USCODE-2024-title2-chap24-subchapII-partA-sec1312.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title21-chap13-subchapI-partD-sec841.pdf",
+      "doc_type": "act",
+      "pages": 9
+    },
+    {
+      "doc_name": "USCODE-2024-title21-chap13-subchapI-partD-sec842.pdf",
+      "doc_type": "act",
+      "pages": 4
+    },
+    {
+      "doc_name": "USCODE-2024-title21-chap13-subchapI-partD-sec843.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title21-chap13-subchapII-sec960.pdf",
+      "doc_type": "act",
+      "pages": 5
+    },
+    {
+      "doc_name": "USCODE-2024-title21-chap9-subchapIII-sec331.pdf",
+      "doc_type": "act",
+      "pages": 10
+    },
+    {
+      "doc_name": "USCODE-2024-title22-chap15-subchapV-sec1382.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title22-chap39-subchapIII-sec2780.pdf",
+      "doc_type": "act",
+      "pages": 4
+    },
+    {
+      "doc_name": "USCODE-2024-title34-subtitleI-chap101-subchapXXIV-sec10534.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title42-chap13A-sec1791.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title42-chap6A-subchapIII-A-partD-sec290ee-8.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title42-chap73-subchapI-sec5821.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title42-chap85-subchapII-partA-sec7522.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title43-chap23-sec988.pdf",
+      "doc_type": "act",
+      "pages": 2
+    },
+    {
+      "doc_name": "USCODE-2024-title46-subtitleII-partB-chap37-sec3713.pdf",
+      "doc_type": "act",
+      "pages": 2
+    },
+    {
+      "doc_name": "USCODE-2024-title46-subtitleII-partB-chap43-sec4307.pdf",
+      "doc_type": "act",
+      "pages": 2
+    },
+    {
+      "doc_name": "USCODE-2024-title46-subtitleVII-chap705-sec70503.pdf",
+      "doc_type": "act",
+      "pages": 1
+    },
+    {
+      "doc_name": "USCODE-2024-title49-subtitleVI-partC-chap325-sec32506.pdf",
+      "doc_type": "act",
+      "pages": 2
+    },
+    {
+      "doc_name": "USCODE-2024-title50-chap53-sec4307.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USCODE-2024-title52-subtitleI-chap103-sec10307.pdf",
+      "doc_type": "act",
+      "pages": 2
+    },
+    {
+      "doc_name": "USCODE-2024-title7-chap3-sec87b.pdf",
+      "doc_type": "act",
+      "pages": 3
+    },
+    {
+      "doc_name": "USREPORTS-528-119.pdf",
+      "doc_type": "court_case",
+      "pages": 22
+    },
+    {
+      "doc_name": "USREPORTS-528-167.pdf",
+      "doc_type": "court_case",
+      "pages": 49
+    },
+    {
+      "doc_name": "USREPORTS-528-225.pdf",
+      "doc_type": "court_case",
+      "pages": 25
+    },
+    {
+      "doc_name": "USREPORTS-528-250.pdf",
+      "doc_type": "court_case",
+      "pages": 9
+    },
+    {
+      "doc_name": "USREPORTS-528-259.pdf",
+      "doc_type": "court_case",
+      "pages": 45
+    },
+    {
+      "doc_name": "USREPORTS-528-304.pdf",
+      "doc_type": "court_case",
+      "pages": 16
+    },
+    {
+      "doc_name": "USREPORTS-528-377.pdf",
+      "doc_type": "court_case",
+      "pages": 54
+    },
+    {
+      "doc_name": "USREPORTS-528-431.pdf",
+      "doc_type": "court_case",
+      "pages": 9
+    },
+    {
+      "doc_name": "USREPORTS-528-458.pdf",
+      "doc_type": "court_case",
+      "pages": 12
+    },
+    {
+      "doc_name": "USREPORTS-528-470.pdf",
+      "doc_type": "court_case",
+      "pages": 25
+    },
+    {
+      "doc_name": "USREPORTS-528-62.pdf",
+      "doc_type": "court_case",
+      "pages": 48
+    },
+    {
+      "doc_name": "USREPORTS-577-404.pdf",
+      "doc_type": "court_case",
+      "pages": 7
+    },
+    {
+      "doc_name": "USREPORTS-580-100.pdf",
+      "doc_type": "court_case",
+      "pages": 40
+    },
+    {
+      "doc_name": "USREPORTS-580-154.pdf",
+      "doc_type": "court_case",
+      "pages": 24
+    },
+    {
+      "doc_name": "USREPORTS-580-178.pdf",
+      "doc_type": "court_case",
+      "pages": 28
+    },
+    {
+      "doc_name": "USREPORTS-580-206.pdf",
+      "doc_type": "court_case",
+      "pages": 50
+    },
+    {
+      "doc_name": "USREPORTS-580-256.pdf",
+      "doc_type": "court_case",
+      "pages": 29
+    },
+    {
+      "doc_name": "USREPORTS-580-285.pdf",
+      "doc_type": "court_case",
+      "pages": 3
+    },
+    {
+      "doc_name": "USREPORTS-580-328.pdf",
+      "doc_type": "court_case",
+      "pages": 29
+    },
+    {
+      "doc_name": "USREPORTS-580-386.pdf",
+      "doc_type": "court_case",
+      "pages": 19
+    },
+    {
+      "doc_name": "USREPORTS-580-405.pdf",
+      "doc_type": "court_case",
+      "pages": 45
+    },
+    {
+      "doc_name": "USREPORTS-580-451.pdf",
+      "doc_type": "court_case",
+      "pages": 22
+    },
+    {
+      "doc_name": "USREPORTS-580-82.pdf",
+      "doc_type": "court_case",
+      "pages": 18
+    },
+    {
+      "doc_name": "USREPORTS-582-497.pdf",
+      "doc_type": "court_case",
+      "pages": 24
+    },
+    {
+      "doc_name": "USREPORTS-582-548.pdf",
+      "doc_type": "court_case",
+      "pages": 15
+    },
+    {
+      "doc_name": "USREPORTS-582-571.pdf",
+      "doc_type": "court_case",
+      "pages": 16
+    },
+    {
+      "doc_name": "USREPORTS-583-133.pdf",
+      "doc_type": "court_case",
+      "pages": 9
+    },
+    {
+      "doc_name": "USREPORTS-72-819.pdf",
+      "doc_type": "court_case",
+      "pages": 4
+    },
+    {
+      "doc_name": "USREPORTS-83-483.pdf",
+      "doc_type": "court_case",
+      "pages": 22
+    },
+    {
+      "doc_name": "USREPORTS-88-71.pdf",
+      "doc_type": "court_case",
+      "pages": 3
+    }
+  ],
+  "edges": [
+    {
+      "source": "97-1025.17.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-15475.pdf",
+      "evidence": [
+        "sec:1005",
+        "sec:101",
+        "sec:1544",
+        "sec:1955",
+        "sec:208",
+        "sec:501(c)",
+        "sec:513",
+        "sec:545"
+      ],
+      "strength": 39
+    },
+    {
+      "source": "97-1025.17.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-1143.pdf",
+      "evidence": [
+        "sec:1005",
+        "sec:101",
+        "sec:1114",
+        "sec:1511",
+        "sec:208",
+        "sec:46502",
+        "sec:513",
+        "sec:876"
+      ],
+      "strength": 35
+    },
+    {
+      "source": "2025-09-01_R45618_1c84f972c20ca7f4e76240f1765975ce267db5e5.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-1143.pdf",
+      "evidence": [
+        "pl:105-277",
+        "pl:107-56",
+        "pl:114-328",
+        "pl:116-92",
+        "sec:201",
+        "sec:206",
+        "sec:207",
+        "sec:307"
+      ],
+      "strength": 17
+    },
+    {
+      "source": "2025-09-01_R45618_1c84f972c20ca7f4e76240f1765975ce267db5e5.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-15475.pdf",
+      "evidence": [
+        "pl:105-277",
+        "pl:114-122",
+        "pl:114-328",
+        "pl:115-44",
+        "sec:201",
+        "sec:206",
+        "sec:207",
+        "sec:207(b)"
+      ],
+      "strength": 17
+    },
+    {
+      "source": "2025-08-22_96-950_ba0aa78750eab8f8819558166365e546b9582223.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-15475.pdf",
+      "evidence": [
+        "sec:102",
+        "sec:1344",
+        "sec:1544",
+        "sec:157",
+        "sec:186",
+        "sec:1955",
+        "sec:201",
+        "sec:501(c)"
+      ],
+      "strength": 13
+    },
+    {
+      "source": "2025-08-22_96-950_ba0aa78750eab8f8819558166365e546b9582223.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-1143.pdf",
+      "evidence": [
+        "sec:102",
+        "sec:1503",
+        "sec:1511",
+        "sec:1512",
+        "sec:1513",
+        "sec:201",
+        "sec:274",
+        "sec:831"
+      ],
+      "strength": 8
+    },
+    {
+      "source": "2025-05-01_R48369_2fc1ee23d652fabb256f7948cc846827f379fda9.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-15475.pdf",
+      "evidence": [
+        "sec:1920",
+        "sec:230",
+        "sec:254",
+        "sec:403",
+        "sec:404",
+        "usc:18-922",
+        "usc:8-1182"
+      ],
+      "strength": 7
+    },
+    {
+      "source": "2025-05-02_R48524_90f4fd2c665557325703f61dacfc74721b6d2f64.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-1143.pdf",
+      "evidence": [
+        "pl:106-113",
+        "pl:107-40",
+        "pl:114-328",
+        "pl:116-92",
+        "pl:117-263",
+        "usc:8-1104"
+      ],
+      "strength": 6
+    },
+    {
+      "source": "2025-05-02_R48524_90f4fd2c665557325703f61dacfc74721b6d2f64.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-15475.pdf",
+      "evidence": [
+        "pl:106-113",
+        "pl:107-40",
+        "pl:114-328",
+        "pl:98-164",
+        "usc:50-1541",
+        "usc:50-1542"
+      ],
+      "strength": 6
+    },
+    {
+      "source": "97-1025.17.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "USCODE-2024-title18-partI-chap44-sec922.pdf",
+      "evidence": [
+        "sec:101",
+        "sec:102",
+        "sec:1028",
+        "sec:103",
+        "usc:8-1101"
+      ],
+      "strength": 5
+    },
+    {
+      "source": "2025-01-07_R48323_8d1b8890ddad5d2f1b6192c860d8a5f2e7a890e6.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-15475.pdf",
+      "evidence": [
+        "sec:501(c)",
+        "sec:501(c)(3)",
+        "sec:6103",
+        "sec:8023"
+      ],
+      "strength": 4
+    },
+    {
+      "source": "2025-05-01_R48369_2fc1ee23d652fabb256f7948cc846827f379fda9.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-1143.pdf",
+      "evidence": [
+        "sec:1921",
+        "sec:403",
+        "sec:404",
+        "usc:8-1182"
+      ],
+      "strength": 4
+    },
+    {
+      "source": "R45631.2.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-1143.pdf",
+      "evidence": [
+        "sec:202(a)",
+        "sec:2510",
+        "sec:553",
+        "usc:44-3501"
+      ],
+      "strength": 4
+    },
+    {
+      "source": "2025-09-01_R45618_1c84f972c20ca7f4e76240f1765975ce267db5e5.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "USCODE-2024-title2-chap24-subchapII-partA-sec1312.pdf",
+      "evidence": [
+        "sec:201",
+        "sec:202",
+        "sec:203"
+      ],
+      "strength": 3
+    },
+    {
+      "source": "2025-09-01_R45618_1c84f972c20ca7f4e76240f1765975ce267db5e5.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "USCODE-2024-title21-chap9-subchapIII-sec331.pdf",
+      "evidence": [
+        "sec:201",
+        "sec:202",
+        "sec:203"
+      ],
+      "strength": 3
+    },
+    {
+      "source": "2025-09-25_R47679_df545388f704d28e5c7411a590b4bce0f19ef5ad.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "COMPS-15475.pdf",
+      "evidence": [
+        "sec:125",
+        "sec:232",
+        "sec:301"
+      ],
+      "strength": 3
+    },
+    {
+      "source": "97-1025.17.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "USCODE-2024-title2-chap24-subchapII-partA-sec1312.pdf",
+      "evidence": [
+        "sec:101",
+        "sec:102",
+        "sec:201"
+      ],
+      "strength": 3
+    },
+    {
+      "source": "97-1025.17.pdf",
+      "source_type": "pov",
+      "relation": "cites",
+      "target": "USCODE-2024-title22-chap39-subchapIII-sec2780.pdf",
+      "evidence": [
+        "pl:98-473",
+        "sec:831"
+      ],
+      "strength": 2
+    }
+  ]
+}
